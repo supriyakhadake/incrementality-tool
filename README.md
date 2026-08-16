@@ -26,10 +26,6 @@ ROI                     = net incremental $ / spend
 
 Illustrative seed data is anchored to public benchmarks: the ANA/DMA 2025 Response Rate Report (house lists 5–9%, prospect lists 2–5%, triggered campaigns ~10%), direct-mail cost of $0.30–2.00 per piece, and financial-services incremental CPA of $75–149.
 
-## Tech
-
-Single-file, dependency-free HTML/CSS/vanilla JavaScript — no build step, no backend, no framework. Just open `index.html` or serve it statically. Typography and color system follow a dark editorial design system (Inter + JetBrains Mono, single accent color).
-
 ## Author
 
 Supriya Khadake
